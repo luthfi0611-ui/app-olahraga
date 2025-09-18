@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aplikasi Todo List - Pelanggar Olahraga</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>📋 Aplikasi Todo List - Pelanggar Olahraga</header>
+
+  <div class="container">
+    <h1>Pelanggar Bagian Olahraga ⚽</h1>
+
+    <div class="input-area">
+      <input type="text" id="nama-input" placeholder="Masukkan nama pelanggar..." />
+      <input type="text" id="pelanggaran-input" placeholder="Masukkan jenis pelanggaran..." />
+      <button id="add-btn">➕ Tambah</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+  </div>
+
+  <h1>Daftar Pelanggar</h1>
+  <table id="pelanggar-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nama Pelanggar</th>
+        <th>Jenis Pelanggaran</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
